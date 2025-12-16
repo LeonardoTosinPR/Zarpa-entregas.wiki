@@ -12,7 +12,7 @@ Bem-vindo ao Wiki oficial do projeto **Zarpa**. Este repositório contém a docu
 * **Leonardo Tosin** (RA: 2654210)
 
 ## 📂 Índice de Entregas
-1.  [Entrega 1: Tema e Descrição do Sistema](link-para-a-pagina-entrega-1)
+1.  [Entrega 1: Tema e Descrição do Sistema](Entrega-1-%E2%80%90-Tema-e-Descri%C3%A7%C3%A3o)
 2.  Entrega 2: Diagramas de Atividades (Em breve)
 3.  Entrega 3: Modelagem do Banco de Dados (Em breve)
 4.  Entrega 4: Sistema Final (Em breve)
