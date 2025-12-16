@@ -7,7 +7,7 @@ O projeto é desenvolvido sob a supervisão da disciplina de **Desenvolvimento d
 
 * **Professor:** Dr. Diego Marczal
 * **Instituição:** UTFPR - Campus Guarapuava
-* **Semestre:** (arrumar depois)
+* **Semestre:** 2025/2
 
 ---
 
@@ -15,18 +15,18 @@ O projeto é desenvolvido sob a supervisão da disciplina de **Desenvolvimento d
 
 <table>
   <tr>
-    <td align="center">
+    <td align="center" width="50%">
       <a href="https://github.com/LeonardoTosinPR">
-        <img src="https://github.com/LeonardoTosinPR.png" width="100px;" alt="Foto Leonardo Tosin"/><br />
-        <sub><b>Leonardo Tosin</b></sub>
-      </a><br />
+        <img src="https://images.weserv.nl/?url=github.com/LeonardoTosinPR.png&w=250&h=250&fit=cover&mask=circle" width="250" alt="Foto Leonardo Tosin"/><br />
+        <h3>Leonardo Tosin</h3>
+      </a>
       RA: 2654210
     </td>
-    <td align="center">
+    <td align="center" width="50%">
       <a href="https://github.com/USUARIO_DA_DUPLA">
-        <img src="https://github.com/USUARIO_DA_DUPLA.png" width="100px;" alt="Foto Dupla"/><br />
-        <sub><b>[Nome da Dupla]</b></sub>
-      </a><br />
+         <img src="https://images.weserv.nl/?url=github.com/USUARIO_DA_DUPLA.png&w=250&h=250&fit=cover&mask=circle" width="250" alt="Foto Dupla"/><br />
+        <h3>[Nome da Dupla]</h3>
+      </a>
       RA: [RA da Dupla]
     </td>
   </tr>
