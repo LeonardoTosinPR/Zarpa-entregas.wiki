@@ -7,21 +7,30 @@ O projeto é desenvolvido sob a supervisão da disciplina de **Desenvolvimento d
 
 * **Professor:** Dr. Diego Marczal
 * **Instituição:** UTFPR - Campus Guarapuava
-* **Semestre:** _(arrumar)_
+* **Semestre:** (arrumar depois)
 
 ---
 
 ## 💻 Equipe de Desenvolvimento
 
-### 👤 Membro 1
-* **Nome Completo:** Leonardo Tosin
-* **R.A.:** 2654210
-* **GitHub:** [@LeonardoTosinPR](https://github.com/LeonardoTosinPR)
-
-### 👤 Membro 2
-* **Nome Completo:** [Nome da Dupla]
-* **R.A.:** [RA da Dupla]
-* **GitHub:** [@UsuarioDupla](https://github.com/UsuarioDupla)
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/LeonardoTosinPR">
+        <img src="https://github.com/LeonardoTosinPR.png" width="100px;" alt="Foto Leonardo Tosin"/><br />
+        <sub><b>Leonardo Tosin</b></sub>
+      </a><br />
+      RA: 2654210
+    </td>
+    <td align="center">
+      <a href="https://github.com/USUARIO_DA_DUPLA">
+        <img src="https://github.com/USUARIO_DA_DUPLA.png" width="100px;" alt="Foto Dupla"/><br />
+        <sub><b>[Nome da Dupla]</b></sub>
+      </a><br />
+      RA: [RA da Dupla]
+    </td>
+  </tr>
+</table>
 
 ---
 
