@@ -7,7 +7,7 @@ O projeto é desenvolvido sob a supervisão da disciplina de **Desenvolvimento d
 
 * **Professor:** Dr. Diego Marczal
 * **Instituição:** UTFPR - Campus Guarapuava
-* **Semestre:** _(arrumar depois)_
+* **Semestre:** 1º periodo de 2026
 
 ---
 
