@@ -15,19 +15,26 @@ O projeto é desenvolvido sob a supervisão da disciplina de **Desenvolvimento d
 
 <table>
   <tr>
-    <td align="center" width="50%">
+    <td align="center" width="33%">
       <a href="https://github.com/LeonardoTosinPR">
         <img src="https://images.weserv.nl/?url=github.com/LeonardoTosinPR.png&w=250&h=250&fit=cover&mask=circle" width="250" alt="Foto Leonardo Tosin"/><br />
         <h3>Leonardo Tosin</h3>
       </a>
       RA: 2654210
     </td>
-    <td align="center" width="50%">
-      <a href="https://github.com/USUARIO_DA_DUPLA">
-         <img src="https://images.weserv.nl/?url=github.com/USUARIO_DA_DUPLA.png&w=250&h=250&fit=cover&mask=circle" width="250" alt="Foto Dupla"/><br />
-        <h3>[Nome da Dupla]</h3>
+    <td align="center" width="33%">
+      <a href="https://github.com/william-wv">
+         <img src="https://images.weserv.nl/?url=github.com/william-wv.png&w=250&h=250&fit=cover&mask=circle" width="250" alt="Foto Dupla"/><br />
+        <h3>William Wendling Veiga</h3>
       </a>
-      RA: [RA da Dupla]
+      RA: [RA]
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/jcelos">
+         <img src="https://images.weserv.nl/?url=github.com/jcelos.png&w=250&h=250&fit=cover&mask=circle" width="250" alt="Foto Dupla"/><br />
+        <h3>João Paulo Vasconcelos</h3>
+      </a>
+      RA: [RA]
     </td>
   </tr>
 </table>
