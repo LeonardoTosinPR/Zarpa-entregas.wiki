@@ -9,7 +9,9 @@ Bem-vindo ao Wiki oficial do projeto **Zarpa**. Este repositório contém a docu
 * **Professor:** Dr. Diego Marczal
 
 ## 👥 Equipe de Desenvolvimento
-* **Leonardo Tosin** (RA: 2654210)
+* **Leonardo Tosin**
+* **William Wendling Veiga**
+* **João Paulo Vasconcelos**
 
 ## 📂 Índice de Entregas
 1.  [Entrega 1: Tema e Descrição do Sistema](Entrega-1-%E2%80%90-Tema-e-Descri%C3%A7%C3%A3o)
