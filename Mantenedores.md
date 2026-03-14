@@ -27,7 +27,7 @@ O projeto é desenvolvido sob a supervisão da disciplina de **Desenvolvimento d
          <img src="https://images.weserv.nl/?url=github.com/william-wv.png&w=250&h=250&fit=cover&mask=circle" width="250" alt="Foto Dupla"/><br />
         <h3>William Wendling Veiga</h3>
       </a>
-      RA: [RA]
+      RA: 2587114
     </td>
     <td align="center" width="33%">
       <a href="https://github.com/jcelos">
