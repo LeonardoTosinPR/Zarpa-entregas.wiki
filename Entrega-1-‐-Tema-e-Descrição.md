@@ -69,6 +69,9 @@ Status possíveis:
 - **Aceito**
 - **Em Rota**
 - **Entregue**
+- **Cancelado**
+- **Recusado**
+- **Nova tentativa** 
 
 ---
 
