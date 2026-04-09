@@ -1,4 +1,4 @@
-# 📌 Entrega 2 — Diagrama de Atividades
+# 📌 Entrega 2 - Diagrama de Atividades
 
 ## 📖 Introdução
 
