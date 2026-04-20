@@ -16,7 +16,7 @@ Bem-vindo ao Wiki oficial do projeto **Zarpa**. Este repositório contém a docu
 ## 📂 Índice de Entregas
 1.  [Entrega 1: Tema e Descrição do Sistema](Entrega-1-%E2%80%90-Tema-e-Descri%C3%A7%C3%A3o)
 2.  [Entrega 2: Diagrama de Atividades](Entrega-2-%E2%80%90-Diagrama-de-Atividades)
-3.  [Entrega 3: Modelagem do Banco de Dados](Entrega-3-%E2%80%90-Banco-de-Dados)
+3.  [Entrega 3: Modelagem do Banco de Dados](Entrega-3-%E2%80%90-Modelagem-do-Banco-de-Dados)
 4.  Entrega 4: Sistema Final (Em breve)
 
 ---
