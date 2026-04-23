@@ -32,8 +32,7 @@ Modelar as principais funcionalidades do sistema, evidenciando:
 
 ## 🧩 Diagramas de Atividades
 
-<img width="879" height="885" alt="{F1996763-2E33-4B98-A37D-FD9350EE0E01}" src="https://github.com/user-attachments/assets/1e8d1ccf-33f3-4a33-ae7b-8a7af210b1a1" />
-
+<img width="739" height="752" alt="{73FE733F-A9FF-4008-BA79-A39A928D56A7}" src="https://github.com/user-attachments/assets/888f925b-258e-4c96-8a2a-9014a99815d4" />
 
 [Link](https://drive.google.com/file/d/1wo6gliX5ZLBSyC8bhMJFfr354X6YrLSz/view?usp=sharing)
 
