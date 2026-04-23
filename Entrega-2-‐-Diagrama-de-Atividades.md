@@ -32,7 +32,10 @@ Modelar as principais funcionalidades do sistema, evidenciando:
 
 ## 🧩 Diagramas de Atividades
 
-![Diagramas](https://raw.githubusercontent.com/LeonardoTosinPR/Zarpa-entregas/main/diagrama%20de%20atividade.jpg)
+<img width="879" height="885" alt="{F1996763-2E33-4B98-A37D-FD9350EE0E01}" src="https://github.com/user-attachments/assets/1e8d1ccf-33f3-4a33-ae7b-8a7af210b1a1" />
+
+
+[Link](https://drive.google.com/file/d/1wo6gliX5ZLBSyC8bhMJFfr354X6YrLSz/view?usp=sharing)
 
 ---
 
