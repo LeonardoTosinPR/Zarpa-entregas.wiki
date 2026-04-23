@@ -112,7 +112,7 @@ Tabela associativa entre pedidos e produtos.
 - Um pedido pode estar vinculado a um entregador
 - Um pedido pode conter vários produtos (N:N)
 - Um produto pode estar presente em vários pedidos (N:N)
-- Um pedido pode possuir um comprovante de entrega (1:1)
+- Um pedido pode possuir vários comprovante de entrega (1:N)
 
 ---
 
