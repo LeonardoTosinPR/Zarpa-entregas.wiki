@@ -1,1 +1,0 @@
-WILLIAM W. VEIGA - https://www.youtube.com/watch?v=x6n5gjYaxhE
