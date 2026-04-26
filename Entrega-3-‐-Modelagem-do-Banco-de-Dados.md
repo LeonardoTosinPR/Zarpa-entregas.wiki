@@ -134,3 +134,9 @@ Tabela associativa entre pedidos e produtos.
 - Uso de ENUM para padronização de status e métodos de pagamento
 - Uso de timestamps para rastreamento de criação de registros
 - Estrutura preparada para expansão com campos comentados
+
+---
+
+## LINK DE APRESENTAÇÃO
+
+WILLIAM W. VEIGA - https://www.youtube.com/watch?v=x6n5gjYaxhE
