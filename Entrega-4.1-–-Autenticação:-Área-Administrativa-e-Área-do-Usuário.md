@@ -328,3 +328,16 @@ FlashMessage é uma mensagem temporária que **existe por apenas uma requisiçã
 | `lib/Authentication/Auth.php` | Gerencia sessão (login, logout, check) |
 | `lib/FlashMessage.php` | Mensagens temporárias entre requisições |
 | `database/schema.sql` | Estrutura da tabela `users` |
+
+
+---
+
+## 🎥 Apresentação da Entrega
+
+Confira abaixo o vídeo de apresentação demonstrando o funcionamento da autenticação nas áreas administrativa e do usuário:
+
+[![Assistir apresentação](https://img.youtube.com/vi/__Rk_77ehfc/0.jpg)](https://youtu.be/__Rk_77ehfc)
+
+🔗 Link direto: https://youtu.be/__Rk_77ehfc
+
+---
