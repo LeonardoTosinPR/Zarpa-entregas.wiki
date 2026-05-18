@@ -29,7 +29,7 @@ Além disso, o CRUD foi integrado diretamente ao sistema de autenticação e aut
 | Item | Link |
 |---|---|
 | Repositório | https://github.com/LeonardoTosinPR/Zarpa-entregas |
-| Vídeo de Demonstração | *(Adicionar link do vídeo)* |
+| Vídeo de Demonstração | *https://youtu.be/7Db4HXHEJ3U* |
 | Link da PR | https://github.com/LeonardoTosinPR/Zarpa-entregas/pull/21 |
 
 ---
