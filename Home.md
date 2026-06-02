@@ -20,7 +20,7 @@ Bem-vindo ao Wiki oficial do projeto **Zarpa**. Este repositório contém a docu
 4.  Entrega 4: Sistema Final
     - [Entrega 4.1: Autenticação - Área Administrativa e Área do Usuário](https://github.com/LeonardoTosinPR/Zarpa-entregas/wiki/Entrega-4.1-%E2%80%93-Autentica%C3%A7%C3%A3o:-%C3%81rea-Administrativa-e-%C3%81rea-do-Usu%C3%A1rio)
     - Entrega 4.2: CRUD completo do sistema
-    - Entrega 4.3: Galeria de Imagens (Relação 1xN)
+    - [Entrega 4.3: Comprovantes de Entrega (Galeria de Imagens / Relação 1xN)](https://github.com/LeonardoTosinPR/Zarpa-entregas/wiki/Entrega-4.3-%E2%80%93-Comprovantes-de-Entrega)
     - Entrega 4.4: Implementação de uma relação NxN
     - Entrega 4.5: Ajax
 
