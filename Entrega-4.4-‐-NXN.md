@@ -19,6 +19,7 @@ Item | Link
 -- | --
 Repositório | https://github.com/LeonardoTosinPR/Zarpa-entregas
 Link da PR | https://github.com/LeonardoTosinPR/Zarpa-entregas/pull/24
+Link do video | https://youtu.be/wpdc5e_cvb8
 
 </body></html><!--EndFragment-->
 </body>
