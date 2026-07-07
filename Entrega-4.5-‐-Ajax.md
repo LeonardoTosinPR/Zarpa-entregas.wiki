@@ -22,7 +22,7 @@ Com essa funcionalidade, o sistema passa a permitir:
 | Repositório | https://github.com/LeonardoTosinPR/Zarpa-entregas |
 | Link da PR | https://github.com/LeonardoTosinPR/Zarpa-entregas/pull/25 |
 | Branch | `leonardo/feature/ajax` |
-| Link do vídeo | *(inserir link da demonstração em vídeo)* |
+| Link do vídeo | https://youtu.be/yKB3LPm13Bs |
 
 ### Comando para popular o banco
 
